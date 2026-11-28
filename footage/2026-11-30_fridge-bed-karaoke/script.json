@@ -1,0 +1,114 @@
+{
+ "title": "Why Chinese EVs Come With Fridges, Beds and Karaoke #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Would you buy a car for its fridge? In China, that is a real sales pitch.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "liauto",
+   "text": "Li Auto builds family SUVs around three things: a fridge, a big screen for the back seats, and a sofa-like second row.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "icecream",
+   "text": "Its product manager says the fridge keeps your ice cream from melting on the drive home.",
+   "clips": [
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "bed",
+   "text": "Xpeng's G9 flattens its seats into a double bed. Even Volkswagen's electric Jetta for China folds into one.",
+   "clips": [
+    {
+     "clip": "11007610_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "passe",
+   "text": "Back in twenty twenty-four, Bloomberg already called fridges and karaoke old news there. Comfort is the new horsepower.",
+   "clips": [
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So which would you pay extra for: a fridge, a bed, or karaoke? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
