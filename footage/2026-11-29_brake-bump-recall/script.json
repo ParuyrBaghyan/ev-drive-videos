@@ -1,0 +1,22 @@
+{
+ "title": "A Driveway Bump Can Fool the Brakes on 67,000 EVs #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "A bump in your driveway can fool the brakes on sixty-seven thousand electric cars.",
+   "clips": [{"clip": "12186283_a.mp4", "ss": 0}, {"clip": "16655564_a.mp4", "ss": 0}]},
+  {"ch": "s", "visual": "trap", "text": "General Motors is recalling them. The trap: you brake gently, turn slowly, and roll over a dip.",
+   "clips": [{"clip": "16976169_a.mp4", "ss": 0}, {"clip": "14770478_a.mp4", "ss": 1}, {"clip": "19797397_a.mp4", "ss": 0}]},
+  {"ch": "s", "visual": "computer", "text": "The brake computer thinks a wheel is slipping, like on ice, and eases off. The car can keep rolling.",
+   "clips": [{"clip": "12882751_a.mp4", "ss": 1}, {"clip": "15185869_a.mp4", "ss": 1}, {"clip": "11007610_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "crashes", "text": "There were twenty minor crashes. One Cadillac Lyriq hit a garage, even after an earlier fix.",
+   "clips": [{"clip": "13294964_a.mp4", "ss": 1}, {"clip": "8470297_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "cure", "text": "The cure is code too: a free update over the air.",
+   "clips": [{"clip": "8328143_a.mp4", "ss": 1}, {"clip": "14504687_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "Brakes that update like your phone. Smarter, or scarier? Follow EV Drive.",
+   "clips": [{"clip": "14700769_b.mp4", "ss": 1}, {"clip": "18321828_a.mp4", "ss": 2}]}
+ ]
+}

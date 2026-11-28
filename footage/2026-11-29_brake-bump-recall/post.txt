@@ -1,0 +1,12 @@
+TITLE: A Driveway Bump Can Fool the Brakes on 67,000 EVs #shorts
+SLOT: 2026-11-29 18:00 America/New_York (NOT scheduled: Metricool free-plan limit of 20 posts reached for November on brand 7793522)
+VIDEO: https://raw.githubusercontent.com/ParuyrBaghyan/ev-drive-videos/main/videos/2026-11-29_brake-bump-recall.mp4
+THUMB: https://raw.githubusercontent.com/ParuyrBaghyan/ev-drive-videos/main/thumbs/2026-11-29_brake-bump-recall.jpg
+TAGS: GM recall, brake recall, Cadillac Lyriq, Chevy Blazer EV, brake software, over-the-air update, electric cars
+
+DESCRIPTION:
+Why GM is recalling 67,380 electric SUVs over brake software.
+
+GM recall 26V717 covers performance all-wheel-drive Cadillac Lyriq, Vistiq and Celestiq and Chevrolet Blazer EV models. If you brake lightly during a slow, sharp turn and cross a bump or dip (like the edge of a driveway), the brake control module can misread the wheel movement as slip and soften braking, so the car may keep rolling; pressing the pedal again restores braking. GM's review found 24 complaints, 20 minor crashes and two minor-injury reports, including a 2024 Lyriq that hit a garage after an earlier brake software fix. The remedy is a free software update, over the air or at a dealer. Smarter or scarier: brakes that update like your phone?
+
+#EV #ElectricCars #CarTech #EVDrive #shorts
