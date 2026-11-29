@@ -1,0 +1,118 @@
+{
+ "title": "Tesla Killed the Cybertruck. Now Used Ones Cost More #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Tesla is ending the Cybertruck. So why are used ones getting more expensive?",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "winddown",
+   "text": "In November, Tesla said production would wind down, and now sells only the Cyberbeast, at about one hundred fifteen thousand dollars.",
+   "clips": [
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "index",
+   "text": "Within a month, used asking prices rose about ten percent, says CarGurus, while the used market dipped.",
+   "clips": [
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "listing",
+   "text": "One New Jersey dealer wants over one hundred fifty thousand dollars for a nearly new Cyberbeast. That's about thirty-six thousand more than new.",
+   "clips": [
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "But those are asking prices, not sales. Many used trucks still sit near seventy thousand.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "8470297_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Collector car, or bubble? Tell me in the comments. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
