@@ -1,0 +1,122 @@
+{
+ "title": "Germany Tested 9.7 Million Cars. Tesla Model Y Came Last #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Germany inspected nine point seven million cars. Among cars at their first inspection, one came last: the Tesla Model Y.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "rate",
+   "text": "On average, six point four percent fail with serious defects. The Model Y? Eighteen point five percent.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "joints",
+   "text": "Its worst flaw? Suspension joints that wear out, twenty four times more often than on other cars.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "8470297_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "brakes",
+   "text": "Then brake discs. Electric cars mostly slow down with the motor, so the discs sit idle and can rust.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fair",
+   "text": "To be fair, these Teslas were driven more. But the best electric car, a Mazda, failed just three percent.",
+   "clips": [
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Heavy batteries, or the way Tesla builds them? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
