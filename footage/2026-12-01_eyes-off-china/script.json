@@ -1,0 +1,129 @@
+{
+ "title": "Mercedes and BMW Quit Eyes-Off Driving. China Didn't #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Mercedes and BMW just gave up on cars that drive while you look away. China is doing the opposite.",
+   "clips": [
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "mercedes",
+   "text": "Mercedes shelved its Drive Pilot this year. In America, it only worked up to forty miles an hour, on a few highways.",
+   "clips": [
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "bmw",
+   "text": "BMW dropped its system too. It topped out near thirty seven miles an hour.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "china",
+   "text": "Now a Chinese minivan, built with Huawei, is testing eyes-off driving on highways at seventy five miles an hour.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "rules",
+   "text": "China gave out its first permits last December. National rules arrive in July twenty twenty seven.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "The catch? These are still road tests and small pilots, not a feature every buyer gets.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Would you look away at seventy five? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
