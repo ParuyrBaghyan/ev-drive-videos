@@ -1,0 +1,125 @@
+{
+ "title": "Electric Cars Just Got $10,000 Cheaper. There's a Catch #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {
+  "EV9": "E V nine",
+  "EV6": "E V six"
+ },
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Some electric cars just got ten thousand dollars cheaper.",
+   "clips": [
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "deals",
+   "text": "Kia cut the electric Niro to twenty nine thousand seven hundred dollars, and the big EV9 to forty four thousand nine hundred.",
+   "clips": [
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "why",
+   "text": "Why? Since the federal tax credit ended, electric cars are just six percent of new car sales.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "So the average new electric car now comes with over six thousand dollars off. That's eleven percent of the price, versus under seven for all cars.",
+   "clips": [
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "The catch? Kia tried the same ten thousand dollar cut last year, and its EV6 and EV9 sales still fell by half.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Is ten thousand off enough to make you switch? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9789657_a.mp4",
+     "ss": 0
+    }
+   ]
+  }
+ ]
+}
