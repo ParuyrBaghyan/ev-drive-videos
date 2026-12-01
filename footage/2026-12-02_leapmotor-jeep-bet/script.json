@@ -1,0 +1,31 @@
+{
+ "title": "The Chinese EV Brand Jeep's Owner Bet $1.6 Billion On #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook",
+   "text": "Jeep's owner bet one and a half billion euros on a Chinese electric car brand most Americans have never heard of.",
+   "clips": [{"clip": "6326861_a.mp4", "ss": 0}, {"clip": "13294964_a.mp4", "ss": 1}, {"clip": "16976169_a.mp4", "ss": 0}]},
+  {"ch": "s", "visual": "who",
+   "text": "It's called Leapmotor. Founded in 2015 by a security camera tycoon, it builds its own motors and chips.",
+   "clips": [{"clip": "14742963_a.mp4", "ss": 0}, {"clip": "8328143_a.mp4", "ss": 0}, {"clip": "14742963_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "deal",
+   "text": "In 2023, Stellantis bought about twenty percent, plus the rights to sell Leapmotor cars outside China.",
+   "clips": [{"clip": "14700769_b.mp4", "ss": 0}, {"clip": "12421980_a.mp4", "ss": 0}, {"clip": "9790186_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "reveal",
+   "text": "Last month, Leapmotor delivered over one hundred eleven thousand cars, up fifty nine percent. Its eighth record month in a row.",
+   "clips": [{"clip": "12186283_a.mp4", "ss": 0}, {"clip": "9790209_a.mp4", "ss": 0}, {"clip": "13979384_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "compare",
+   "text": "That's more than Stellantis sold per month in America last quarter, with all its brands combined.",
+   "clips": [{"clip": "18321828_b.mp4", "ss": 0}, {"clip": "14700769_a.mp4", "ss": 1}, {"clip": "16655564_a.mp4", "ss": 0}]},
+  {"ch": "s", "visual": "catch",
+   "text": "The catch? A brutal price war. Leapmotor cut this year's profit target by forty percent.",
+   "clips": [{"clip": "8470297_a.mp4", "ss": 0}, {"clip": "6326861_a.mp4", "ss": 4}, {"clip": "19797397_a.mp4", "ss": 0}]},
+  {"ch": "s", "visual": "ending",
+   "text": "Smart bet, or is Jeep's owner training its own rival? Follow EV Drive.",
+   "clips": [{"clip": "18321828_a.mp4", "ss": 0}, {"clip": "14504687_b.mp4", "ss": 0}]}
+ ]
+}
