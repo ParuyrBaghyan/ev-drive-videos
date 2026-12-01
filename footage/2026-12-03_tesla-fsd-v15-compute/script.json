@@ -1,0 +1,122 @@
+{
+ "title": "Tesla's Self-Driving Computer Is Running Out of Room #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Tesla just launched its smartest self-driving software. And its boss admits the car's computer is nearly maxed out.",
+   "clips": [
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "update",
+   "text": "Version fifteen began rolling out November twenty first. Tesla claims twenty five times better handling of critical moments, but never says better than what.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "limit",
+   "text": "Musk says one new feature, a live 3D road view, lags because computing power is limited.",
+   "clips": [
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "And no bigger chip is coming. The next one goes to Tesla's robot. Musk: cars will remain at AI four.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "hw3",
+   "text": "Teslas sold from 2019 to 2023 are worse off. Those cars need a new computer and cameras. Still no upgrade date.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Musk says AI four is enough for superhuman driving. Do you believe him? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 4
+    }
+   ]
+  }
+ ]
+}
