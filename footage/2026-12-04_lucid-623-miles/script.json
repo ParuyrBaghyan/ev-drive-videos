@@ -1,0 +1,118 @@
+{
+ "title": "This Electric SUV Went 623 Miles on One Charge. The Catch #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "An electric SUV just drove six hundred twenty three miles on one charge. But wait until you see the speed.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "route",
+   "text": "Last month, a Lucid Gravity crossed France, from the mountains to the Atlantic coast.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 5
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "record",
+   "text": "It's a Guinness record for electric SUVs, beating the Polestar three's five hundred eighty one miles.",
+   "clips": [
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "The catch? About twenty seven hours of driving. Average speed: twenty four miles per hour.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "why",
+   "text": "Slow driving cuts air drag, and the trip ended far below where it started. Its official European range is four hundred fifty nine miles.",
+   "clips": [
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Real world win, or slow motion stunt? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
