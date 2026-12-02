@@ -1,0 +1,120 @@
+{
+ "title": "This Renault Hides Its Motors Inside the Wheels #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "This new Renault hides its two electric motors inside the rear wheels. Engineers have chased that idea for a century.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0,
+     "speed": 0.7
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 2.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "history",
+   "text": "Porsche built a car with motors in its wheels in 1900. The idea never caught on.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "why",
+   "text": "Why bother? No drive shafts, no gearbox. Power goes straight into the wheel, freeing space and wasting less energy.",
+   "clips": [
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "The Renault five Turbo three E makes about five hundred forty horsepower. Only nineteen eighty will be built.",
+   "clips": [
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 1,
+     "speed": 0.8
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "The catch: every bump now hits the motor, and heavy wheels are harder to control. Ford walked away from it, worried about durability.",
+   "clips": [
+    {
+     "clip": "11007610_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "8470297_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, the future, or a century-old idea that still won't work? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
