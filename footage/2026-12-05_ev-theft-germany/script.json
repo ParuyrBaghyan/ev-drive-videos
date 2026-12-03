@@ -1,0 +1,133 @@
+{
+ "title": "Two Electric Cars Just Made Germany's Most-Stolen List #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Germany's new list of most stolen cars has a surprise: two electric cars in the top twenty.",
+   "clips": [
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "totals",
+   "text": "Thefts fell about fourteen percent last year, but insurers still paid two hundred fifty four million euros.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "The Kia E V six ranks tenth: about one in two hundred is stolen. The Hyundai Ioniq five is thirteenth.",
+   "clips": [
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "compare",
+   "text": "For a Volkswagen, it's one in five thousand.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "how",
+   "text": "Insurers don't say why. But reports describe a gadget disguised as a game console that cracks their keyless entry in seconds.",
+   "clips": [
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fair",
+   "text": "Kia says cars built since early twenty twenty four are better protected.",
+   "clips": [
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Keyless entry, or a real key? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 0
+    }
+   ]
+  }
+ ]
+}
