@@ -1,0 +1,118 @@
+{
+ "title": "Tesla's Cheapest Car Won't Move Unless You Pay Monthly #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "You can now order a Tesla for under thirty thousand dollars. It has no steering wheel and no pedals.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "what",
+   "text": "It's the two seat Cybercab, Tesla's cheapest car ever. Orders opened in November, by invitation only.",
+   "clips": [
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "Here's the catch. It won't drive unless you also pay two hundred ninety nine dollars a month for Tesla's autonomy subscription.",
+   "clips": [
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "zones",
+   "text": "And it only works inside Tesla's robotaxi zones, in a few cities in Texas and Florida.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "Over five years, that adds up to about forty seven thousand dollars. A new Model three starts at thirty seven thousand. Even Elon Musk called the fee too high.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So is it a cheap car, or a car you rent forever? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 0
+    }
+   ]
+  }
+ ]
+}
