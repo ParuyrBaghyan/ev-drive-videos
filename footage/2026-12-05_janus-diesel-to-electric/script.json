@@ -1,0 +1,137 @@
+{
+ "title": "This Diesel Truck Became Electric in 6 Days #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "This big rig used to burn diesel. Now it's electric, and it swaps batteries in four minutes.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "convert",
+   "text": "An Australian company pulls out the engine, keeps the cab and the chassis, and finishes in about six days.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "8470297_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "port",
+   "text": "Its first American truck just went to work at the Port of Los Angeles.",
+   "clips": [
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "swap",
+   "text": "No waiting to charge: it drops an empty six hundred kilowatt hour battery and grabs a full one.",
+   "clips": [
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "money",
+   "text": "New electric semis have averaged over four hundred thousand dollars. This conversion costs about one hundred seventy five thousand, and for the first trucks, incentives cover most of it.",
+   "clips": [
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14535946_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "The catch: it needs swap stations. Australia already runs twenty eight of these trucks.",
+   "clips": [
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "9789657_a.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Rebuild old trucks, or buy new electric ones? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0
+    }
+   ]
+  }
+ ]
+}
