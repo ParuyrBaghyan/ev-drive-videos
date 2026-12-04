@@ -1,0 +1,97 @@
+{
+ "title": "This Electric Motor Is 99% Efficient. Here's the Catch #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "A gas car puts only about thirty percent of its fuel's energy to work. This electric motor claims ninety-nine.",
+   "clips": [
+    "8470297_b.mp4",
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0
+    },
+    "12882751_a.mp4"
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "factory",
+   "text": "Chinese carmaker G A C just built its one hundred thousandth of these motors.",
+   "clips": [
+    "14742963_a.mp4",
+    "13294964_a.mp4",
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "core",
+   "text": "The trick: a glassy metal core, five times thinner than normal steel, that wastes about half as much energy.",
+   "clips": [
+    "8328143_a.mp4",
+    "14535946_a.mp4",
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "rpm",
+   "text": "It spins up to thirty thousand times a minute, so the whole drive weighs about a hundred thirty pounds.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 2,
+     "speed": 0.7
+    },
+    "14700769_b.mp4",
+    "14504687_b.mp4"
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "But here's the catch. Ninety-nine percent is the peak. Over a full test cycle, the whole drive gets about ninety-four.",
+   "clips": [
+    "12421980_a.mp4",
+    "12186283_a.mp4",
+    "14504687_a.mp4"
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "range",
+   "text": "G A C says that still adds twenty to thirty miles of range on the same battery.",
+   "clips": [
+    "13979384_a.mp4",
+    "9790209_a.mp4",
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Real breakthrough, or just a better number? Tell me below. Follow EV Drive.",
+   "clips": [
+    "18321828_a.mp4",
+    "9790186_a.mp4"
+   ]
+  }
+ ]
+}
