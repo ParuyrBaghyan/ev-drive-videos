@@ -1,0 +1,22 @@
+{
+ "title": "BYD Is Losing Buyers in China. So Where Are Its Cars Going? #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "B Y D is losing buyers in China. So how did it just sell half a million cars in one month?",
+   "clips": ["13294964_a.mp4", "12421980_a.mp4", {"clip": "9790186_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "home", "text": "At home, its sales are down a quarter this year.",
+   "clips": ["12186283_a.mp4", "14770478_a.mp4"]},
+  {"ch": "s", "visual": "abroad", "text": "The answer is abroad. Two years ago, B Y D sold thirty-one thousand cars outside China in November. This November? One hundred seventy-three thousand.",
+   "clips": ["18321828_b.mp4", "14700769_a.mp4", {"clip": "13979384_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "share", "text": "Four in ten of its cars are now sold abroad, and its overseas goal jumped from one point three to one point eight million.",
+   "clips": ["16976169_a.mp4", "9790209_a.mp4", {"clip": "14742963_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "factories", "text": "It already builds cars in Brazil, with Hungary next, while a brutal price war in China squeezes its profits.",
+   "clips": ["14742963_a.mp4", "8328143_a.mp4", "6326861_a.mp4"]},
+  {"ch": "s", "visual": "ending", "text": "Is B Y D coming to your country next? Would you buy one? Follow EV Drive.",
+   "clips": ["18321828_a.mp4", {"clip": "9790187_a.mp4", "ss": 1}]}
+ ]
+}
