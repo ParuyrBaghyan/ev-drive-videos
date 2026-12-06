@@ -1,0 +1,22 @@
+{
+ "title": "Europe's Best-Selling Car Isn't a Tesla. Not Yet #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "Elon Musk says the Model Y is the best-selling car on Earth. So why is it losing Europe to a cheap gas car?",
+   "clips": ["13294964_a.mp4", "16976169_a.mp4", {"clip": "12421980_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "race", "text": "After ten months, the Dacia Sandero leads Europe with one hundred eighty-one thousand. The Model Y is just five thousand behind.",
+   "clips": ["14700769_b.mp4", "12186283_a.mp4", {"clip": "18321828_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "price", "text": "In Germany, the Sandero starts under fourteen thousand euros. The Model Y? Almost forty thousand.",
+   "clips": ["6326861_a.mp4", "9790209_a.mp4"]},
+  {"ch": "s", "visual": "twist", "text": "The twist: Tesla delivers in waves. In September, the Model Y was number one. In October, thirty-first.",
+   "clips": ["14742963_a.mp4", "9790186_a.mp4", {"clip": "13979384_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "trend", "text": "And it's up fifty-two percent this year, while the Sandero is down eleven.",
+   "clips": ["14700769_a.mp4", {"clip": "9790187_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "Will the Model Y overtake the Sandero by New Year? Guess in the comments. Follow EV Drive.",
+   "clips": ["18321828_a.mp4", "14504687_a.mp4"]}
+ ]
+}
