@@ -1,0 +1,22 @@
+{
+ "title": "1 in 3 New Cars in Britain Is Electric. The Catch #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "Last month, one in three new cars sold in Britain was fully electric. Gas cars were barely ahead.",
+   "clips": ["12421980_a.mp4", "9790186_a.mp4", {"clip": "13294964_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "usa", "text": "In America, it's about six in a hundred.",
+   "clips": ["14700769_b.mp4", {"clip": "16976169_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "rule", "text": "So did the British fall in love with electric cars? Not exactly. A government rule says a third of each carmaker's new cars must be zero emission this year.",
+   "clips": ["8328143_a.mp4", "14742963_b.mp4", {"clip": "9790183_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "gap", "text": "But so far this year, they're only at twenty-seven percent. So carmakers are cutting prices, about nine thousand three hundred pounds off the average electric car.",
+   "clips": ["14770478_a.mp4", "6326861_a.mp4", {"clip": "9790209_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "quote", "text": "Even their trade group says no industry can sustain a year-round Black Friday. And in twenty twenty-eight, the target jumps to fifty-two percent.",
+   "clips": ["14742963_a.mp4", "12186283_a.mp4", {"clip": "14535946_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "Smart push or fake demand? Tell me in the comments. Follow EV Drive.",
+   "clips": ["18321828_b.mp4", "11007610_a.mp4"]}
+ ]
+}
