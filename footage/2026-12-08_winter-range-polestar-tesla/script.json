@@ -1,0 +1,24 @@
+{
+ "title": "Your EV Loses Range in the Cold. One Brand Beat Tesla #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "Your electric car can lose about twenty-two percent of its range at freezing.",
+   "clips": ["11007610_a.mp4", {"clip": "15185869_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "study", "text": "That's the average from a new study of over fifty-nine thousand electric cars. At twenty degrees Fahrenheit, they keep just sixty-nine percent.",
+   "clips": ["13294964_a.mp4", {"clip": "11007610_b.mp4", "ss": 1}, "12882751_a.mp4"]},
+  {"ch": "s", "visual": "tesla", "text": "Tesla usually wins this test. Its cars keep eighty-five percent at freezing.",
+   "clips": ["9790186_a.mp4", {"clip": "14700769_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "polestar", "text": "But this winter, one brand beat it. Polestar, at eighty-eight percent. The catch? That's just one model, the Polestar 2.",
+   "clips": ["13979384_a.mp4", {"clip": "18321828_b.mp4", "ss": 1}, "12421980_a.mp4"]},
+  {"ch": "s", "visual": "bottom", "text": "And the bottom of the list? An older Toyota kept only seventy percent.",
+   "clips": [{"clip": "15185869_a.mp4", "ss": 4}, "12186283_a.mp4"]},
+  {"ch": "s", "visual": "tips", "text": "The big difference is a heat pump, worth up to eight percent. And warm your car while it's still plugged in.",
+   "clips": ["14504687_b.mp4", "9790187_a.mp4", {"clip": "9790209_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "Would you drive electric through your winter? Tell me your city in the comments. Follow EV Drive.",
+   "clips": ["18321828_a.mp4", {"clip": "16976169_a.mp4", "ss": 0.5}]}
+ ]
+}
