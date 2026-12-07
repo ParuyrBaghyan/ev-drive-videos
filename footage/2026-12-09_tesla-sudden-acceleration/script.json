@@ -1,0 +1,22 @@
+{
+ "title": "Do Teslas Speed Up On Their Own? The Feds Just Answered #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "Your Tesla may be one of two point two million that a petition wanted recalled for speeding up on its own.",
+   "clips": ["14504687_b.mp4", {"clip": "12882751_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "claims", "text": "Drivers filed three hundred thirty-six complaints. Two hundred fifty ended in crashes, and ninety-four people were hurt.",
+   "clips": ["12186283_a.mp4", {"clip": "19797397_a.mp4", "ss": 0.5}, {"clip": "16655564_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "theory", "text": "The petition blamed the electronics: a car reading a light foot as full throttle.",
+   "clips": ["14504687_a.mp4", {"clip": "14742963_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "verdict", "text": "On December fourth, federal safety regulators closed the case. Their verdict? Pedal misapplication. Drivers pressed the accelerator instead of the brake.",
+   "clips": ["8328143_a.mp4", {"clip": "12421980_a.mp4", "ss": 1}, {"clip": "14700769_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "again", "text": "It's the second time they reached that answer, after a review in twenty twenty-one. No recall, no software fix.",
+   "clips": [{"clip": "13294964_a.mp4", "ss": 1}, "9790186_a.mp4"]},
+  {"ch": "s", "visual": "ending", "text": "So, driver error, or should the car stop it? Tell me in the comments. Follow EV Drive.",
+   "clips": ["18321828_a.mp4", {"clip": "16976169_a.mp4", "ss": 0.5}]}
+ ]
+}

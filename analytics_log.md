@@ -37,3 +37,22 @@ Takeaways:
 - Posting gaps kill views: Shorts get almost no views after the first day or two, so a day without a post is a day with almost no views.
 - Best days pair A and B (viewer's own car or wallet, or a big brand with a surprise). Days built on industry/business stories or history were the weakest.
 - Rules added to the brief on 2026-12-07: filters A/B first, at most one industry Short every 2–3 days, no history without a news peg, and every hook says "you/your" with a number in the first 2 seconds.
+
+## Week 2026-11-30 → 2026-12-06 (pulled 2026-12-07, Monday 12:00-slot run)
+
+Views this week: 4,974 for Nov 30–Dec 4 (Dec 5–6 not yet reported by Metricool) vs 39 the week before (Nov 23–29, monthly limit, almost nothing published). Subscribers: 22 (Nov 30) → 27 (Dec 6), +5. Per-video metrics (YTVP) still return nothing.
+
+| Day | Views | Shorts that day (tags) |
+|---|---|---|
+| Nov 30 | 2 | none published (Nov limit) |
+| Dec 1 | 1,672 | Model Y last in German inspections (B) · Mercedes/BMW quit eyes-off driving (B) |
+| Dec 2 | 693 | $10,000 EV discounts (A, ind) · Leapmotor/Jeep owner (ind) |
+| Dec 3 | 1,048 | Tesla self-driving computer out of room (A, B) · Renault in-wheel motors (other) |
+| Dec 4 | 1,559 | 623-mile range record (B) · Tesla's cheapest car needs a monthly fee (A, B) |
+| Dec 5 | n/a | Germany most-stolen EVs (A, B) · diesel truck converted to electric (other) |
+| Dec 6 | n/a | GAC 99% motor (B) · BYD losing buyers in China (ind) |
+
+Takeaways:
+- Same pattern as the baseline: the two Tesla-heavy A/B days (Dec 1, Dec 4) led; the only day with two industry-flavoured Shorts (Dec 2) was the weakest posting day.
+- Posting resumed on Dec 1 and views jumped from single digits to 700–1,700 a day, confirming gaps are what hurt most.
+- Heads-up: December's 20-post Metricool limit will be reached with the Dec 10 18:00 Short (16 posts Dec 1–8 already scheduled/published).
