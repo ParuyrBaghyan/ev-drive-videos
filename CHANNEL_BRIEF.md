@@ -8,7 +8,14 @@ This file is the standing instruction for every daily run. Follow it exactly.
 - Goal set by the owner (updated 2026-11-08): act as an experienced YouTube content strategist for automotive tech, EVs, Tesla, Chinese EV makers and futuristic engineering. Every video must still teach one real, fact-checked idea, but **no generic textbook topics** ("How X works" on its own is not allowed). Wrap the lesson in a story people want to click, watch to the end, and argue about in the comments. Broad audience first: a non-car person must understand the title in 2 seconds.
 
 ## Content strategy (pick every topic through this)
-Topics must come from at least one of these angles:
+
+**Two filters come first (owner's decision, 2026-12-07, from channel analytics).** Our best days (Nov 8 preconditioning 2,148 views; Dec 1 Model Y last in TÜV 1,672; Nov 10 door-handle ban 1,573; Dec 4 Cybercab monthly fee 1,559) all hit the viewer's own car or wallet, or showed a big brand with a surprising result. Industry/business stories (sales charts, investments, exports, policy) and history were our weakest days (Nov 15 290; Nov 4 362; Nov 9 398; Nov 13 480; Dec 2 693). So every topic must pass at least one of these, and the best topics pass both:
+- **A. It affects the viewer personally:** their car, their money, their safety, their daily driving ("your EV secretly…", doors that won't open, a fee to drive, a hidden cost).
+- **B. A big brand with a surprise:** Tesla, BYD, Xiaomi, Toyota, Ford, Mercedes, Waymo… doing or suffering something unexpected (came last, got banned, broke a record, charges a fee).
+- **Industry/business stories** (sales rankings, market share, investments, exports, government targets) are allowed **at most once every 2–3 days** (check the last 4–6 entries in `topics_log.md`), and even then frame them around what it means for the viewer ("this is why your next EV may be cheaper").
+- **History** is dropped unless it has a fresh news peg (a new record, a revival, a recall).
+
+Topics must also come from at least one of these angles:
 1. **Controversial automotive facts** — true facts that start arguments (EVs cost 49% more to insure; brand-new cars sold as "used" in China).
 2. **Hidden problems with EVs** — real downsides, told honestly, with numbers (door handles that won't open after a crash, tire wear, repair costs).
 3. **Technologies that seem impossible** — 5-minute charging, 500 km/h EVs, no-lithium batteries, a car that spins like a tank.
@@ -20,10 +27,13 @@ Topics must come from at least one of these angles:
 How to choose (every run):
 - First run a quick news search (WebSearch, e.g. "EV news this week", "Tesla news", "BYD news", "Xiaomi EV news"). If something big and checkable broke in the last 14 days, make the Short about it.
 - Otherwise take the highest-ranked unused idea from `ideas_bank.md` (mark it used there, with date and slot). Shorts may use one part of a big idea (its hook, its mid-video reveal, or its ending question).
+- Reject any candidate that fails filters A/B above (or breaks the industry/history limits) before scoring.
 - Score the chosen topic on: broad appeal 30% · emotion (fear, money, awe, rivalry) 25% · timeliness 20% · debate potential 15% · visual payoff 10%. Prefer the highest score; never repeat a topic in `topics_log.md` unless there is a genuinely new angle or news peg.
 - The two Shorts of the same day must use different angles from the list above.
 
-Every Short is built as: **hook** (a surprising claim or uncomfortable question in the first sentence, never "Today we'll learn…") → **story** (a rivalry, a mystery, a problem, a record) → **mid-point reveal** (the unexpected fact that pays off the title) → **ending** with a question that makes people comment (pick a side, guess a number, would you…?), then the "Follow EV Drive" line.
+**Hook rule (owner, 2026-12-07):** the first sentence must speak to the viewer with "you", "your" or "your car", and contain a concrete number, both inside the first ~2 seconds of audio (e.g. "Your EV loses up to 41 percent of its range at 20 degrees.", "You'd pay 299 dollars a month just to make this Tesla move."). The first scene's on-screen overlay shows that same number big from frame one.
+
+Every Short is built as: **hook** (a surprising claim or uncomfortable question in the first sentence, following the hook rule above, never "Today we'll learn…") → **story** (a rivalry, a mystery, a problem, a record) → **mid-point reveal** (the unexpected fact that pays off the title) → **ending** with a question that makes people comment (pick a side, guess a number, would you…?), then the "Follow EV Drive" line.
 
 Honesty rules stay absolute: fact-check every claim with WebSearch/WebFetch, no invented numbers, no false claims about any brand, present both sides on controversial questions, and the video must clearly deliver what the title promises.
 
@@ -97,3 +107,10 @@ Rules:
 - Before starting, call `getScheduledPosts` for that day (use `extendedRange: true` so already-published posts show up too) and skip only if a YouTube post already exists **in your own slot** (publication time within ±1 hour of the slot). A post in the other slot is expected — never double-post a slot.
 - Before picking a topic, also check today's other-slot post (and `topics_log.md`) so the two Shorts of the day have different topics and angles (see Content strategy).
 - Append the episode to `topics_log.md` (date, slot, angle, topic, title, sources) and mark the idea used in `ideas_bank.md` if it came from there and push again.
+
+## Weekly analytics check (every Monday, done by the 12:00-slot run only)
+If the run starts on a Monday (America/New_York date), before making the Short:
+1. Call Metricool `getAnalyticsDataByMetrics` for the brand with metrics `["YTEV01","YTEV02","YTEV05","YTEV06"]` (subscribers, daily views, gained, lost) from the previous Monday through yesterday. Per-video metrics (YTVP/YTVV) currently return nothing; try `["YTVP02","YTVP17","YTVP06","YTVP08"]` once and use them if they return rows.
+2. Append a section to `analytics_log.md`: the week's dates, total views, subscriber count and change, a table of each day's views next to that day's two Shorts (from `topics_log.md`), each Short tagged with its filter (A personal / B brand surprise / industry / other), and 2–3 plain-English takeaways (which kind won, which lost, any day with no posts). Days are a mix of both Shorts plus older videos, so state patterns as clues, not proof.
+3. If the week shows a clear pattern that contradicts the Content strategy rules, don't change this brief yourself; mention it in that run's notification so the owner can decide.
+4. Include a one-line weekly summary (views this week vs last week, subscribers) in that run's notification even if nothing else went wrong.
