@@ -1,0 +1,22 @@
+{
+ "title": "GM Is Ending America's Cheapest Electric Car. Here's Why #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "You can buy America's cheapest new electric car for twenty-eight thousand nine hundred ninety-five dollars. Not for long.",
+   "clips": ["16976169_a.mp4", {"clip": "9790209_a.mp4", "ss": 1}, {"clip": "9790183_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "specs", "text": "The new Chevy Bolt goes two hundred sixty-two miles and fast charges from ten to eighty percent in twenty-six minutes.",
+   "clips": [{"clip": "13979384_a.mp4", "ss": 2}, "9790187_a.mp4", {"clip": "9790186_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "timeline", "text": "Production started in Kansas in November twenty twenty-five. Reports say it ends January fifteenth, after just fourteen months.",
+   "clips": ["14742963_a.mp4", {"clip": "14742963_b.mp4", "ss": 1}, {"clip": "8328143_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "sales", "text": "The problem? Sales. General Motors sold just over eight thousand this year through September. The old Bolt sold about sixty-two thousand in twenty twenty-three.",
+   "clips": [{"clip": "13294964_a.mp4", "ss": 1}, "12186283_a.mp4", {"clip": "12421980_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "gas", "text": "The seventy-five hundred dollar tax credit is gone, and the plant switches to the gas-powered Equinox.",
+   "clips": ["6326861_a.mp4", {"clip": "8470297_b.mp4", "ss": 0.5}, {"clip": "8470297_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "So, is the cheap electric car dead, or did nobody want it? Tell me below. Follow EV Drive.",
+   "clips": [{"clip": "18321828_a.mp4", "ss": 1}, {"clip": "19797397_a.mp4", "ss": 0.3}]}
+ ]
+}
