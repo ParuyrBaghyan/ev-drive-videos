@@ -1,0 +1,22 @@
+{
+ "title": "Electric Cars Have 88% More Problems. One Type Is Worse #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "Your next electric car could have eighty-eight percent more problems than a gas car.",
+   "clips": [{"clip": "8470297_a.mp4", "ss": 0.5}, "9790187_a.mp4", {"clip": "16976169_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "survey", "text": "That's from Consumer Reports' new survey of about three hundred twenty thousand cars, released in December.",
+   "clips": [{"clip": "13294964_a.mp4", "ss": 1}, "8328143_a.mp4", {"clip": "12421980_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "phev", "text": "But electric cars aren't the worst. Plug-in hybrids, with a battery and a gas engine, had one hundred twelve percent more problems.",
+   "clips": [{"clip": "9790183_a.mp4", "ss": 1}, {"clip": "8470297_b.mp4", "ss": 0.5}, {"clip": "14700769_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "hybrid", "text": "Regular hybrids? About nine percent fewer problems than gas cars. Honda ranked first for reliability, then Toyota.",
+   "clips": [{"clip": "13979384_a.mp4", "ss": 1}, "12186283_a.mp4", {"clip": "14504687_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "brands", "text": "And experience matters. Tesla made the reliability top ten, while Audi's newest electric SUV was the least reliable electric car in the survey.",
+   "clips": [{"clip": "14742963_a.mp4", "ss": 0.5}, {"clip": "9790186_a.mp4", "ss": 1}, {"clip": "14504687_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "So, would you buy a brand-new electric model, or wait a few years? Tell me below. Follow EV Drive.",
+   "clips": [{"clip": "18321828_a.mp4", "ss": 1}, {"clip": "19797397_a.mp4", "ss": 0.3}]}
+ ]
+}
