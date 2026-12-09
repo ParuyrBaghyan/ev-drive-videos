@@ -1,0 +1,22 @@
+{
+ "title": "Charging Your EV Can Cost More Than Gas. Here's When #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "If your electric car isn't a Tesla, Supercharging now costs you fifteen percent more than a year ago.",
+   "clips": [{"clip": "9790186_a.mp4", "ss": 0.5}, "9790187_a.mp4", {"clip": "16976169_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "prices", "text": "Non-Tesla drivers pay about fifty-seven cents per kilowatt-hour. Tesla owners and members, about forty, also up nine percent.",
+   "clips": [{"clip": "9790209_a.mp4", "ss": 1}, {"clip": "6326861_a.mp4", "ss": 0.5}, {"clip": "9790183_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "home", "text": "Now, one hundred miles takes a typical electric car about thirty kilowatt-hours. At home, at eighteen cents, that's about five fifty.",
+   "clips": [{"clip": "13979384_a.mp4", "ss": 1}, {"clip": "14770478_a.mp4", "ss": 0.5}, {"clip": "14535946_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "super", "text": "At a Supercharger without a membership? About seventeen dollars.",
+   "clips": [{"clip": "9790186_a.mp4", "ss": 4}, {"clip": "6326861_a.mp4", "ss": 4}]},
+  {"ch": "s", "visual": "gas", "text": "A gas car doing twenty-seven miles per gallon, at three dollars fifty a gallon? About thirteen.",
+   "clips": [{"clip": "8470297_b.mp4", "ss": 0.5}, {"clip": "14700769_b.mp4", "ss": 1}, {"clip": "18321828_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "So fast charging can cost more than gas, and home charging less than half. Tell me: do you charge mostly at home, or at fast chargers? Follow EV Drive.",
+   "clips": [{"clip": "12882751_a.mp4", "ss": 0.5}, {"clip": "9790187_a.mp4", "ss": 4}, {"clip": "18321828_a.mp4", "ss": 1}]}
+ ]
+}
