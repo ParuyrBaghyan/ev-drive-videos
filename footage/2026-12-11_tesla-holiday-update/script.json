@@ -1,0 +1,22 @@
+{
+ "title": "Your Tesla Is Getting 15+ New Features. Not Every Car #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "Your Tesla is about to get more than fifteen new features, for free, over the air.",
+   "clips": [{"clip": "14504687_a.mp4", "ss": 0.5}, {"clip": "16976169_a.mp4", "ss": 0.5}, {"clip": "12882751_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "free", "text": "Tesla announced its Holiday Update on December eighth. No dealer visit, no bill.",
+   "clips": [{"clip": "9790209_a.mp4", "ss": 0.5}, {"clip": "14700769_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "grok", "text": "The big one: Grok, Tesla's A I assistant, can now write and send your text messages. And older Model 3 and Model Y cars with the Intel computer finally get Grok too.",
+   "clips": [{"clip": "14504687_b.mp4", "ss": 0.5}, {"clip": "19797397_a.mp4", "ss": 0.3}, {"clip": "14504687_a.mp4", "ss": 4}]},
+  {"ch": "s", "visual": "family", "text": "Parents get a switch to turn the rear screen fully off. Plus a bigger font, H B O Max and Disney Plus.",
+   "clips": [{"clip": "12186283_a.mp4", "ss": 0.5}, {"clip": "16976169_a.mp4", "ss": 2.5}, {"clip": "12882751_a.mp4", "ss": 4}]},
+  {"ch": "s", "visual": "catch", "text": "The catch: Tesla hasn't said exactly which cars get what. And the newest self-driving software has no version announced for older Hardware 3 cars.",
+   "clips": [{"clip": "14700769_b.mp4", "ss": 1}, {"clip": "8470297_a.mp4", "ss": 0.5}, {"clip": "13979384_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "ending", "text": "So, free updates: the best part of owning a Tesla, or a car that's never finished? Tell me below. Follow EV Drive.",
+   "clips": [{"clip": "18321828_a.mp4", "ss": 1}, {"clip": "9790187_a.mp4", "ss": 1}, {"clip": "14504687_b.mp4", "ss": 4}]}
+ ]
+}
