@@ -1,0 +1,122 @@
+{
+ "title": "Is Your Cheap Car Safe in a Crash? One Scored 24% #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your cheap little car could give you just twenty-four percent crash protection.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.3
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "test",
+   "text": "On December third, Euro N CAP crash-tested sixteen affordable small cars.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "best",
+   "text": "The top score: Ford's Tourneo Courier at eighty-four percent, then B Y D's electric Dolphin Surf and Toyota's Yaris at eighty-three.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "t03",
+   "text": "But Leapmotor's T 03, sold at Stellantis dealers, scored fifty-six. Its cabin became unstable in the frontal test, and the footwell tore open.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "worst",
+   "text": "The worst was the DR one point zero, a small Italian electric car. Twenty-four percent, and zero for rear crashes.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So electric isn't the problem: the B Y D beat nearly every gas car. Would you pay more for a safer small car? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
