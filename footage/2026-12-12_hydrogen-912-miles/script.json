@@ -1,0 +1,28 @@
+{
+ "title": "This Hyundai Drove 912 Miles on One Fill. There's a Problem #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook",
+   "text": "You'd stop at least twice to charge most battery electric cars over nine hundred twelve miles. This one never refueled.",
+   "clips": [{"clip": "13979384_a.mp4", "ss": 1}, {"clip": "9790186_a.mp4", "ss": 0.5}, {"clip": "18321828_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "nexo",
+   "text": "Hyundai's hydrogen Nexo crossed Japan on one fill, through heavy rain and steep climbs.",
+   "clips": [{"clip": "14700769_a.mp4", "ss": 1}, {"clip": "12421980_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "record",
+   "text": "That beat the Toyota Mirai's record of eight hundred forty-five miles.",
+   "clips": [{"clip": "14700769_b.mp4", "ss": 1}, {"clip": "8328143_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "rated",
+   "text": "Its official Korean range is only about four hundred forty-seven miles.",
+   "clips": [{"clip": "12882751_a.mp4", "ss": 0.5}, {"clip": "14742963_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "catch",
+   "text": "The catch: California had just fifty open hydrogen stations in twenty twenty-five, working about sixty percent of the time. And hydrogen cost about thirty-five dollars a kilogram.",
+   "clips": [{"clip": "12186283_a.mp4", "ss": 0.5}, {"clip": "8470297_a.mp4", "ss": 0.5}, {"clip": "6326861_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "ending",
+   "text": "Hydrogen for road trips, or a battery you charge at home? Tell me below. Follow EV Drive.",
+   "clips": [{"clip": "18321828_a.mp4", "ss": 1}, {"clip": "9790183_a.mp4", "ss": 0.5}, {"clip": "9790187_a.mp4", "ss": 1}]}
+ ]
+}
