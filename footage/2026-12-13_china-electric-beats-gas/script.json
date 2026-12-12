@@ -1,0 +1,129 @@
+{
+ "title": "Gas Cars Just Lost in China. America Isn't Even Close #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your next car, if you lived in China? Only forty percent of new cars there still burn fuel.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "8470297_b.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "milestone",
+   "text": "Over a full year, fully electric cars just beat them, forty-one to forty.",
+   "clips": [
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fine",
+   "text": "And that forty even includes regular hybrids.",
+   "clips": [
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "november",
+   "text": "In November, electric cars passed half of all new sales for the first time.",
+   "clips": [
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "usa",
+   "text": "In America? About six percent.",
+   "clips": [
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "The catch: China's car sales fell twenty-two percent this year, while electric car sales dipped less than three percent.",
+   "clips": [
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14535946_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, is America falling behind, or smart to wait? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  }
+ ]
+}
