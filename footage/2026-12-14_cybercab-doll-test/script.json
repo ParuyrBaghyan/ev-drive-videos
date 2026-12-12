@@ -1,0 +1,22 @@
+{
+ "title": "A Tesla Robotaxi, a Doll and a Milk Crate. What's Going On? #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "You get eighteen seconds of video: a man steps out of Tesla's Cybercab and sets a child-sized doll on a milk crate.",
+   "clips": [{"clip": "12186283_a.mp4", "ss": 0.3}, {"clip": "19797397_a.mp4", "ss": 0.3}, {"clip": "14504687_b.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "phoenix", "text": "A fan filmed it in Phoenix and says Tesla was testing whether its driverless taxi stops for kids. Tesla hasn't explained.",
+   "clips": [{"clip": "12421980_a.mp4", "ss": 1}, {"clip": "14504687_a.mp4", "ss": 0.5}, {"clip": "12882751_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "waymo", "text": "Waymo tests on a private, one hundred thirteen acre track, with over forty thousand test scenarios.",
+   "clips": [{"clip": "8328143_a.mp4", "ss": 0.5}, {"clip": "14700769_a.mp4", "ss": 1}, {"clip": "14770478_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "twist", "text": "The twist? In twenty twenty-two, a critic aired ads of a Tesla hitting child-size mannequins. Tesla called that testing likely fraudulent.",
+   "clips": [{"clip": "16655564_a.mp4", "ss": 0.3}, {"clip": "13294964_a.mp4", "ss": 1}, {"clip": "19797397_a.mp4", "ss": 0.2}]},
+  {"ch": "s", "visual": "musk", "text": "Elon Musk says Tesla's driverless taxis have zero injuries so far, and Arizona is next.",
+   "clips": [{"clip": "14700769_b.mp4", "ss": 1}, {"clip": "18321828_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "So, a doll on a crate: smart, cheap testing, or not nearly enough? Follow EV Drive.",
+   "clips": [{"clip": "18321828_a.mp4", "ss": 1}, {"clip": "12882751_a.mp4", "ss": 2}]}
+ ]
+}
