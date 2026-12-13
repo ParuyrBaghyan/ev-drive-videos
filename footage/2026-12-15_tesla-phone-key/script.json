@@ -1,0 +1,137 @@
+{
+ "title": "Your Tesla Now Checks If Your Phone Has Moved #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your phone can be twenty-five meters away, and a thief can still drive off in your Tesla.",
+   "clips": [
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.2
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "relay",
+   "text": "It's called a relay attack. One gadget sits near your phone, another at the car, passing the Bluetooth key signal back and forth. Researchers did it to a Model 3 in twenty twenty-two.",
+   "clips": [
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "adac",
+   "text": "Germany's biggest car club has tested more than eight hundred fifty cars with keyless entry. Almost half could be unlocked this way.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "And Tesla was one of seventeen brands with no properly protected model.",
+   "clips": [
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fix",
+   "text": "Now Tesla has quietly added a new check. If your phone hasn't moved, the car simply won't drive until you pick it up.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "The catch: it doesn't stop thieves unlocking the doors, and a spare phone left in the car can't start it anymore.",
+   "clips": [
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "11007610_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Smart fix, or one more hassle? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
