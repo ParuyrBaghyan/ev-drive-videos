@@ -1,0 +1,22 @@
+{
+ "title": "Pressing This Window Switch Could Unlatch Your Door #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "One hundred fourteen Rivians have a flaw: your window switch could unlatch your door.",
+   "clips": [{"clip": "16976169_a.mp4", "ss": 0.2}, {"clip": "14504687_a.mp4", "ss": 0.5}, {"clip": "19797397_a.mp4", "ss": 0.3}]},
+  {"ch": "s", "visual": "cause", "text": "Rivian says a ground bolt on a body controller wasn't tight enough, and can work loose.",
+   "clips": [{"clip": "8470297_a.mp4", "ss": 0.5}, {"clip": "14742963_a.mp4", "ss": 1}, {"clip": "8328143_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "effect", "text": "Then the controller misreads your buttons. Press a window switch, and a door, or even the front trunk, can open while driving.",
+   "clips": [{"clip": "12882751_a.mp4", "ss": 0.5}, {"clip": "14700769_b.mp4", "ss": 1}, {"clip": "15185869_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "twist", "text": "The twist? The twenty twenty-six R1S and R1T just earned five stars in federal crash tests.",
+   "clips": [{"clip": "13979384_a.mp4", "ss": 1}, {"clip": "16655564_a.mp4", "ss": 0.3}, {"clip": "14700769_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "context", "text": "Rivian expects about one in five to have the fault. No crashes are known, the car warns you, and the fix is free.",
+   "clips": [{"clip": "8470297_b.mp4", "ss": 0.5}, {"clip": "14504687_b.mp4", "ss": 0.5}, {"clip": "11007610_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "Electronic door latches: progress, or risk? Tell me below. Follow EV Drive.",
+   "clips": [{"clip": "18321828_a.mp4", "ss": 1}, {"clip": "12186283_a.mp4", "ss": 0.5}]}
+ ]
+}
