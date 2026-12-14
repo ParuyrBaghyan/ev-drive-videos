@@ -1,0 +1,122 @@
+{
+ "title": "This Electric Sedan's Airbag Flaw Has No Warning Light #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Twenty-seven thousand Lucid Air sedans are recalled, and your passenger's airbag is the problem.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.2
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "cause",
+   "text": "Its maker, Joyson, clamped one part inside with the wrong force.",
+   "clips": [
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "effect",
+   "text": "In a crash, that airbag may deploy improperly, and nothing on the dash warns you first.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "twist",
+   "text": "The twist? No crash exposed it. Lucid caught it in its own tests, and thinks about sixteen percent of cars have the flaw.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fix",
+   "text": "No injuries are known. The fix is a free inspection and a new airbag, not a software update.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Would you wait for the letter, or book a check today? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}

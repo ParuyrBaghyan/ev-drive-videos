@@ -56,3 +56,22 @@ Takeaways:
 - Same pattern as the baseline: the two Tesla-heavy A/B days (Dec 1, Dec 4) led; the only day with two industry-flavoured Shorts (Dec 2) was the weakest posting day.
 - Posting resumed on Dec 1 and views jumped from single digits to 700–1,700 a day, confirming gaps are what hurt most.
 - Heads-up: December's 20-post Metricool limit will be reached with the Dec 10 18:00 Short (16 posts Dec 1–8 already scheduled/published).
+
+## Week 2026-12-07 → 2026-12-13 (pulled 2026-12-14, Monday 12:00-slot run)
+
+Views this week: 6,375 for Dec 7–12 (Dec 13 not yet reported by Metricool) vs 4,974 for Nov 30–Dec 4 last week (+28%). Subscribers: 27 (Dec 6) → 29 (Dec 13), +2 (30 on Dec 10, one lost since). Per-video metrics (YTVP) still return nothing.
+
+| Day | Views | Shorts that day (tags) |
+|---|---|---|
+| Dec 7 | 1,144 | Waymo lets 13-year-olds ride alone (A, B) · Model Y vs Dacia Sandero (B, ind) |
+| Dec 8 | 2,436 | 1 in 3 UK cars electric (ind/policy) · winter range, one brand beat Tesla (A, B) |
+| Dec 9 | 962 | Do Teslas speed up on their own? (A, B) · BMW i3 beats any Tesla on range (B) |
+| Dec 10 | 1,159 | GM ends the cheapest EV (A, B) · EVs 88% more problems (A, B) |
+| Dec 11 | 482 | none published (December 20-post Metricool limit reached Dec 10) |
+| Dec 12 | 192 | none published (limit) |
+| Dec 13 | n/a | none published (limit) |
+
+Takeaways:
+- Best day of the channel so far (Dec 8, 2,436) again paired a viewer's-own-car topic (winter range loss) with a big-brand surprise (Tesla beaten); clue, not proof, since the UK Short was the same day.
+- Days with two A+B Shorts (Dec 9, Dec 10) held ~1,000 views; no day this week fell below ~950 while posting.
+- Once posting stopped on Dec 11 (monthly limit), views fell 482 → 192 in two days: the Metricool free-plan cap now costs roughly 3 weeks of posting a month. Videos for Dec 11–31 are being made and committed but not scheduled.
