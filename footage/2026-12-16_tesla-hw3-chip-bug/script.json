@@ -1,0 +1,28 @@
+{
+ "title": "Paid $15,000 for Self-Driving? Your Tesla May Never Do It #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook",
+   "text": "You could have paid Tesla fifteen thousand dollars for self-driving, and your car may never do it alone.",
+   "clips": [{"clip": "14700769_a.mp4", "ss": 0.5}, {"clip": "6326861_a.mp4", "ss": 1.5}, {"clip": "14504687_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "who",
+   "text": "It's about Teslas built from twenty nineteen to twenty twenty-three. Around four million cars share the same older computer.",
+   "clips": [{"clip": "13294964_a.mp4", "ss": 2}, {"clip": "12882751_a.mp4", "ss": 1}, {"clip": "12421980_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "bug",
+   "text": "This month, Elon Musk told shareholders why it struggles. The chip has a hardware bug. Its memory runs at just one eighth the speed of the newer one.",
+   "clips": [{"clip": "8328143_a.mp4", "ss": 1}, {"clip": "14742963_b.mp4", "ss": 1}, {"clip": "14504687_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "software",
+   "text": "Those cars still get a lighter version, but a driver must watch the road. The newest one skips them.",
+   "clips": [{"clip": "14700769_b.mp4", "ss": 2}, {"clip": "19797397_a.mp4", "ss": 0.3}, {"clip": "12186283_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "deal",
+   "text": "So, what do owners get? Asked about moving the software to a new Tesla, with a discount, Musk said yes. But he gave no price and no date. And you'd have to buy another car.",
+   "clips": [{"clip": "16976169_a.mp4", "ss": 0.2}, {"clip": "6326861_a.mp4", "ss": 5}, {"clip": "9790209_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending",
+   "text": "What's fair here: a discount, a new computer, or a full refund? Tell me below. Follow EV Drive.",
+   "clips": [{"clip": "13979384_a.mp4", "ss": 2}, {"clip": "18321828_a.mp4", "ss": 2}]}
+ ]
+}
