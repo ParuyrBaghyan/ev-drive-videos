@@ -1,0 +1,126 @@
+{
+ "title": "Cybertruck Just Beat the Ford F-150. There's a Catch #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your Ford pickup just lost, eighty-nine to eighty-three, to Tesla's Cybertruck.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "scores",
+   "text": "Those are J.D. Power's new owner ratings for big pickups. Chevy, Toyota and Ram all finished lower too.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "claim",
+   "text": "Tesla calls it the most reliable truck in its class. But on quality and reliability, the gap to Ford is just two points.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "recalls",
+   "text": "Tesla has also recalled the Cybertruck eleven times, once because a steel panel could fall off on the road.",
+   "clips": [
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "twist",
+   "text": "Here's the twist. These scores come from early ownership, because no new truck is old enough for the three-year survey. And in J.D. Power's own study of brand-new cars this year, the Ford ranked first in its class.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So which one would you trust for ten years: the Cybertruck or the Ford? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1.5
+    }
+   ]
+  }
+ ]
+}
