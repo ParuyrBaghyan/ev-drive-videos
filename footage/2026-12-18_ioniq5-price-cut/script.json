@@ -1,0 +1,126 @@
+{
+ "title": "This EV Got $7,350 Cheaper. You Might Not Save a Cent #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your next electric car just got seven thousand dollars cheaper. But you might not save a cent.",
+   "clips": [
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "cut",
+   "text": "In a comparison of fifty-one electric cars, Hyundai's Ioniq 5 had the biggest price cut: seventeen percent since September last year.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "Here's the catch. Last year, many buyers also got a seventy-five hundred dollar federal tax credit. Subtract that, and the old price was actually a hundred and fifty dollars lower than today's.",
+   "clips": [
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "honda",
+   "text": "Honda did the same thing. It cut the Prologue by exactly seventy-five hundred dollars, the size of the credit that died.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "winner",
+   "text": "But some people really do win. Single buyers earning over a hundred and fifty thousand dollars got no credit before. Now everyone gets the lower price.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1.5
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So is that a real discount, or just the old price with a new sticker? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 0.4
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1.5
+    }
+   ]
+  }
+ ]
+}
