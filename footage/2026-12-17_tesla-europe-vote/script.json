@@ -1,0 +1,141 @@
+{
+ "title": "Tesla Slowed Down Its Self-Driving to Win Over Europe #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your Tesla could soon steer itself in twenty-seven countries. But it had to slow down first.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "vote",
+   "text": "On December fifteenth, European Union countries voted yes to Tesla's driver assistance. Twelve already allow it. Fifteen are still waiting.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "name",
+   "text": "First, the name. Germany called Full Self-Driving somewhat misleading. In Europe, it's now Tesla Assisted Driving.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "speed",
+   "text": "Then, the speed. It could go up to fifty percent over the limit. Now the maximum is ten.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "hands",
+   "text": "Above eighty-one miles an hour, your hands must be on the wheel, and you always have to watch the road.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "11007610_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "twist",
+   "text": "Here's the twist. Teslas with the older computer aren't covered. And the wider rollout still needs a final sign-off, expected in January.",
+   "clips": [
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Would you accept a ten percent speed cap on your car? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 6
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 5
+    }
+   ]
+  }
+ ]
+}
