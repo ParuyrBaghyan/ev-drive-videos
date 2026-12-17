@@ -1,0 +1,28 @@
+{
+ "title": "This $2,500 Car Feature May Run a Red Light #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook",
+   "text": "You'd pay twenty-five hundred dollars for your car to handle the whole drive, and it might still run a red light.",
+   "clips": [{"clip": "12186283_a.mp4", "ss": 0.5}, {"clip": "6326861_a.mp4", "ss": 3}, {"clip": "12421980_a.mp4", "ss": 4}]},
+  {"ch": "s", "visual": "who",
+   "text": "That warning comes from Rivian itself. Its new Point to Point system steers, brakes and stops at lights, hands-free. The first owners got it this week.",
+   "clips": [{"clip": "16976169_a.mp4", "ss": 0.5}, {"clip": "14700769_a.mp4", "ss": 4}, {"clip": "9790209_a.mp4", "ss": 3}]},
+  {"ch": "s", "visual": "limits",
+   "text": "But read the owner's guide. It won't pull over for an ambulance. It won't dodge potholes. And don't use it on wet or snowy roads.",
+   "clips": [{"clip": "19797397_a.mp4", "ss": 0.5}, {"clip": "16655564_a.mp4", "ss": 1}, {"clip": "11007610_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "quote",
+   "text": "Here's the surprise. The guide says it doesn't make your car self-driving at all. You must watch the road the entire time.",
+   "clips": [{"clip": "12882751_a.mp4", "ss": 4}, {"clip": "13979384_a.mp4", "ss": 5}]},
+  {"ch": "s", "visual": "fair",
+   "text": "To be fair, this is an early version, and Rivian is being upfront. In test rides, reporters found it smooth, even too careful at stop signs.",
+   "clips": [{"clip": "8328143_a.mp4", "ss": 4}, {"clip": "14700769_b.mp4", "ss": 4}, {"clip": "13294964_a.mp4", "ss": 5}]},
+  {"ch": "s", "visual": "ending",
+   "text": "So, would you pay for a driver you have to babysit? Yes or no? Follow EV Drive.",
+   "clips": [{"clip": "18321828_b.mp4", "ss": 3}, {"clip": "18321828_a.mp4", "ss": 5}]}
+ ]
+}
