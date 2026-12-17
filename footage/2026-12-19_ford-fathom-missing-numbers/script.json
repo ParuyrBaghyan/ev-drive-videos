@@ -1,0 +1,130 @@
+{
+ "title": "What Ford Hasn't Told You About Its $28,350 Truck #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "You could buy a brand-new electric truck for twenty-eight thousand dollars. There are just two important numbers Ford hasn't shared.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "price",
+   "text": "It's called the Fathom. The average new car in America now sells for fifty-one thousand. Even with delivery, this truck starts about twenty-one thousand lower.",
+   "clips": [
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "gets",
+   "text": "Ford promises more passenger space than a Toyota RAV4, and a battery that can power your house in a blackout.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14535946_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "range",
+   "text": "Missing number one: how far it goes. Ford has talked about a three hundred mile battery option. But for the cheap version, there's still no range.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 6
+    },
+    {
+     "clip": "11007610_b.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fee",
+   "text": "Number two: the hands-free driving. The hardware is on every truck, but using it takes a paid plan or a trial, and Ford hasn't set the price. On today's Fords, it's fifty dollars a month.",
+   "clips": [
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Orders open early next year. Would you reserve one before you know the range? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
