@@ -1,0 +1,141 @@
+{
+ "title": "A Chinese EV Just Beat Porsche. You Can't Buy It in the US #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "In America, you can't buy the 1,582 horsepower car that just beat Porsche.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "who",
+   "text": "It comes from BYD, the Chinese brand known for cheap electric cars. Its new supercar is called Denza Z.",
+   "clips": [
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "lap",
+   "text": "In Germany, it lapped the famous Nürburgring, almost 13 miles long, in under 6 minutes 51 seconds.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "half",
+   "text": "Here's the surprise. BYD's last record car had nearly 3,000 horsepower. This one has about half that, and it was 8 seconds faster.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 2.5
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "The catch? It's the track version, with an added roll cage. And in China, it costs about 176,000 dollars.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "senate",
+   "text": "And this month, the US Senate voted to keep Chinese cars out until at least 2042. It still has to become law.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, should Americans be allowed to buy it? Yes or no? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
