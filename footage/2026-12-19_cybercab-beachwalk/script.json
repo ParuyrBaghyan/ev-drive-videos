@@ -1,0 +1,137 @@
+{
+ "title": "A Driverless Tesla Took the Beach Path. A Bike Stopped It #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your beach walk just got a 15 mile an hour Tesla, with nobody driving.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "where",
+   "text": "This happened in Miami Beach. A robotaxi with no steering wheel turned onto the Beachwalk, a path closed to cars.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "bike",
+   "text": "A man on a bike rode ahead, turned around, and put his bike against its hood. The man said he prayed it would stop. And it did.",
+   "clips": [
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "close",
+   "text": "He says it almost hit a mother with a stroller. Nobody was hurt, but police called it too close for comfort.",
+   "clips": [
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fence",
+   "text": "Here's the surprise. The fix is an invisible fence. Police want Tesla's software to block every pedestrian-only area in the city.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 5
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fair",
+   "text": "To be fair, Tesla reports 3.1 million driverless miles and zero people injured. But one news site counted two crashes with injuries.",
+   "clips": [
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, would you want these cars in your city? Yes or no? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 0
+    }
+   ]
+  }
+ ]
+}
