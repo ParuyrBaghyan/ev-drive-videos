@@ -1,0 +1,140 @@
+{
+ "title": "This BMW Slows Its Own Charging. It Doesn't Tell You #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {
+  "iX3": "I-X-3",
+  "iX5": "I-X-5"
+ },
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your 21 minute charging stop can quietly turn into 35 minutes. And your car won't tell you why.",
+   "clips": [
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "who",
+   "text": "Some owners of BMW's new electric iX3 have already seen it.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "test",
+   "text": "One reviewer drove the bigger iX5 across America. After many fast charges, its 460 kilowatts became 100 to 140.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "twist",
+   "text": "Here's the twist. It's not a bug. BMW did this on purpose. The car slows charging to protect your battery from lasting damage.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "cure",
+   "text": "The cure? A few days of slower charging, below 100 kilowatts. Then BMW says full speed comes back.",
+   "clips": [
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 5
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fair",
+   "text": "To be fair, BMW says more than 99 percent of drivers never notice. And a warning message starts in March.",
+   "clips": [
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, would you give up charging speed for a longer battery life? Yes or no? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 5
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
