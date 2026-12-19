@@ -1,0 +1,145 @@
+{
+ "title": "EV Drivers Speed More. So Why Do They Crash Less? #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "You could crash up to 42 percent less in an electric car, even with a heavy foot.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "study",
+   "text": "That's from a new American study of more than 600,000 cars.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "odd",
+   "text": "Here's the strange part. Electric car drivers speed more, and they accelerate much harder.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "same",
+   "text": "But compare drivers who accelerate equally hard, and the electric cars crashed less in every group. From 8 percent less, up to 42.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 2.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "tesla",
+   "text": "Now look at people who own two cars, and one is a Tesla. Same driver, but 19 percent fewer crashes in the Tesla. In 2022, that gap was 48.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fair",
+   "text": "To be fair, an older insurance study found the opposite. After switching to electric, claims went up 14 percent.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, which one feels safer to you? Gas, or electric? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
