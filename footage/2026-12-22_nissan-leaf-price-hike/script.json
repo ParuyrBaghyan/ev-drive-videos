@@ -1,0 +1,137 @@
+{
+ "title": "The Cheap Nissan Leaf Is Gone. Now You Pay $5,200 More #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "You now pay 5,200 dollars more for the cheapest Nissan Leaf.",
+   "clips": [
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "prices",
+   "text": "Nissan dropped last year's base Leaf, which started at 29,990 dollars. The 2027 Leaf starts at 35,190.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "range",
+   "text": "And here's the twist. The cheaper car went farther. 303 miles of range, versus 288 now.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "extras",
+   "text": "The base screen shrinks too, and heated front seats are now an extra cost option.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "11007610_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "shelved",
+   "text": "Nissan says it streamlined the lineup. A cheaper Leaf with a smaller battery was planned for America, but it never arrived.",
+   "clips": [
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "bolt",
+   "text": "And Chevy's Bolt, America's cheapest new electric car, reportedly ends production next month.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, would you pay more for less range? Yes or no? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 3
+    }
+   ]
+  }
+ ]
+}
