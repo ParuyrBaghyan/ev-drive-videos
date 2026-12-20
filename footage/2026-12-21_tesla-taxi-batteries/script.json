@@ -1,0 +1,153 @@
+{
+ "title": "45 Tesla Taxis, 9 Million Miles. How Many New Batteries? #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "You would need about 45 years to drive as far as this one Tesla taxi. 621,000 miles.",
+   "clips": [
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "where",
+   "text": "It worked for nine years in Kelowna, Canada, and hit a million kilometers in September.",
+   "clips": [
+    {
+     "clip": "11007610_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fleet",
+   "text": "Its company has put about 45 Teslas on the road. Together, they drove 9 million miles. So how many batteries were replaced? Take a guess.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "four",
+   "text": "Four. Just four, according to the company.",
+   "clips": [
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "crash",
+   "text": "So what took most of these taxis off the road? Not batteries. Collisions, with other cars and animals.",
+   "clips": [
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.3
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "But here's the catch. That million kilometer car reportedly needed a new battery too, at about 186,000 miles. And taxis pile up miles fast, so this tells us less about old age.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "11007610_b.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, would you buy a used electric car with 200,000 miles on it? Yes or no? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 3
+    }
+   ]
+  }
+ ]
+}
