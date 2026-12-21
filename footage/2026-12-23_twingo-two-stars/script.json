@@ -1,0 +1,118 @@
+{
+ "title": "This Cheap Electric Car Got Just 2 Safety Stars. Here's Why #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your next cheap electric car might get just 2 out of 5 safety stars.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "twingo",
+   "text": "That's what Europe's crash testers just gave the new Renault Twingo, a small electric car. It starts at about 20,000 euros.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "crash",
+   "text": "The twist? In the crash part of the test, it scored 74 percent. Not bad. But in one side impact, a rear door opened.",
+   "clips": [
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "tech",
+   "text": "It lost its stars on the tech that avoids crashes. Renault fits only the driver aids the law requires, so safe driving scored 33 percent.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "audi",
+   "text": "Renault says it left some out to keep the price low. Audi's small electric car, tested the same week, got 5 stars.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "Would you give up safety tech for a cheaper car? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
