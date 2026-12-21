@@ -1,0 +1,145 @@
+{
+ "title": "Skip This Winter Habit and Your Tesla Loses 63 Miles #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "You could lose 63 miles of range this winter by skipping one tap.",
+   "clips": [
+    {
+     "clip": "11007610_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "cold",
+   "text": "European testers ran 21 electric cars at 19 degrees. On short, cold trips, a Tesla Model Y dropped from 299 miles to 144.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "11007610_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "preheat",
+   "text": "Then they changed one thing. They warmed up the car before driving, while it was still plugged in. The Tesla jumped to 207 miles.",
+   "clips": [
+    {
+     "clip": "9790183_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 3
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "why",
+   "text": "Why? The first few minutes of heating use the most power. Preheat, and it comes from the wall, not your battery.",
+   "clips": [
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "14535946_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14770478_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "Not every car wins, though. A big Mercedes gained 88 miles. But a tiny city car gained only 3.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.5
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "The catch? You need a plug where you park, and that electricity isn't free. Start 15 to 20 minutes before you leave.",
+   "clips": [
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, do you preheat, or just get in and freeze? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "15185869_a.mp4",
+     "ss": 5
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 2
+    }
+   ]
+  }
+ ]
+}
