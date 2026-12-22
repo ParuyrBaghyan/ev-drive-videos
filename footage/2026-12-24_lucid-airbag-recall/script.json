@@ -1,0 +1,22 @@
+{
+ "title": "Lucid Has a Problem a Software Update Can't Fix #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "Your passenger's airbag may not open properly in nearly 28,000 Lucid Air sedans.",
+   "clips": [{"clip": "16976169_a.mp4", "ss": 0.5}, {"clip": "14700769_b.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ota", "text": "Lucid fixed its last big recall with a software update. This one needs a service visit, the Air's fifth recall this year.",
+   "clips": [{"clip": "14504687_a.mp4", "ss": 1}, {"clip": "14504687_b.mp4", "ss": 1}, {"clip": "12882751_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "stud", "text": "A metal stud inside the passenger airbag sticks out too far, so in a crash it may not deploy properly.",
+   "clips": [{"clip": "14742963_a.mp4", "ss": 1}, {"clip": "8328143_a.mp4", "ss": 1}, {"clip": "19797397_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "reveal", "text": "The twist: Lucid thinks only about 16 percent of these cars have the flaw. It's recalling every Air built before July 2026 anyway.",
+   "clips": [{"clip": "13294964_a.mp4", "ss": 1}, {"clip": "14700769_a.mp4", "ss": 1}, {"clip": "13979384_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "fix", "text": "No crashes or injuries are reported. Owners get letters on February 1st, and the fix is free.",
+   "clips": [{"clip": "8470297_a.mp4", "ss": 1}, {"clip": "8470297_b.mp4", "ss": 1}, {"clip": "6326861_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ending", "text": "Would you wait for the letter, or call Lucid today? Follow EV Drive.",
+   "clips": [{"clip": "18321828_b.mp4", "ss": 1}, {"clip": "9790209_a.mp4", "ss": 1}]}
+ ]
+}
