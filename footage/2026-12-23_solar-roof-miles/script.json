@@ -1,0 +1,22 @@
+{
+ "title": "Solar Panels on Your EV Sound Amazing. The Real Test Didn't #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook", "text": "Solar panels on your electric car could add about 12 miles a day. A real test got less than 2.",
+   "clips": [{"clip": "9789657_a.mp4", "ss": 0.5}, {"clip": "18321828_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "study", "text": "Scientists in China mounted a new double-layer solar panel on an electric car and drove it through a winter in Inner Mongolia.",
+   "clips": [{"clip": "8328143_a.mp4", "ss": 1}, {"clip": "11007610_a.mp4", "ss": 1}, {"clip": "15185869_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "lab", "text": "In the lab, these cells hit almost 35 percent efficiency. Silicon alone tops out around 29.",
+   "clips": [{"clip": "14742963_a.mp4", "ss": 1}, {"clip": "9789657_a.mp4", "ss": 4}]},
+  {"ch": "s", "visual": "reveal", "text": "But on the car, half a square meter of panel made just over half a kilowatt hour a day. That's under 2 miles of driving.",
+   "clips": [{"clip": "13979384_a.mp4", "ss": 1}, {"clip": "9790187_a.mp4", "ss": 1}, {"clip": "14700769_a.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "sim", "text": "The 12 miles is a simulation, with panels on the roof, hood and doors. And the real panel lost over 8 percent of its power in 51 days.",
+   "clips": [{"clip": "14700769_b.mp4", "ss": 1}, {"clip": "12882751_a.mp4", "ss": 1}, {"clip": "11007610_b.mp4", "ss": 2}]},
+  {"ch": "s", "visual": "ending", "text": "Would you pay extra for a solar roof? Follow EV Drive.",
+   "clips": [{"clip": "18321828_b.mp4", "ss": 1}, {"clip": "9790209_a.mp4", "ss": 2}]}
+ ]
+}
