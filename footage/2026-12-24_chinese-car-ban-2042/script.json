@@ -1,0 +1,124 @@
+{
+ "title": "You Won't Buy a Chinese Car Until 2042. Here's Why #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {
+  "BYD Seagull": "B. Y. D. Seagull"
+ },
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "You won't be able to buy a Chinese car in America until at least 2042.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "vote",
+   "text": "The Senate passed the ban unanimously, then the House, 405 votes to 7.",
+   "clips": [
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "scope",
+   "text": "It covers cars from China, Russia, Iran and North Korea, plus the software that connects them.",
+   "clips": [
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.3
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "owner",
+   "text": "Carmakers more than 25 percent owned from those countries can't build them here either.",
+   "clips": [
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "price",
+   "text": "Supporters call these cars rolling data collectors. The catch: a BYD Seagull costs under 10,000 dollars in China. An average new car here, about 51,000.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.3
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So is this protecting you, or your carmaker? Tell me below. Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
