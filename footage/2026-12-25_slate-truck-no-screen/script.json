@@ -1,0 +1,31 @@
+{
+ "title": "This $24,950 Electric Truck Has No Screen. Here's Why #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {"s": "s"},
+ "scenes": [
+  {"ch": "s", "visual": "hook",
+   "text": "You can now order an electric pickup for 24,950 dollars, and it has no touchscreen.",
+   "clips": [{"clip": "13979384_a.mp4", "ss": 1}, {"clip": "6326861_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "start",
+   "text": "Slate, a startup backed by Jeff Bezos, started building it in Indiana on December 21.",
+   "clips": [{"clip": "14742963_a.mp4", "ss": 0.5}, {"clip": "14742963_b.mp4", "ss": 1}, {"clip": "8328143_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "missing",
+   "text": "To hit that price, it skips power windows, the big screen, and even paint. Every truck comes out gray.",
+   "clips": [{"clip": "14504687_a.mp4", "ss": 1}, {"clip": "16976169_a.mp4", "ss": 0.3}, {"clip": "12186283_a.mp4", "ss": 0.5}]},
+  {"ch": "s", "visual": "parts",
+   "text": "The trick: about 800 parts, versus 4,000 in some cars. No paint shop. Want color? You buy a wrap.",
+   "clips": [{"clip": "14742963_b.mp4", "ss": 4}, {"clip": "8470297_a.mp4", "ss": 1}, {"clip": "14742963_a.mp4", "ss": 4}]},
+  {"ch": "s", "visual": "specs",
+   "text": "You get two seats, about 205 miles of estimated range, and 20 to 80 percent in about 30 minutes.",
+   "clips": [{"clip": "9790187_a.mp4", "ss": 0.5}, {"clip": "14700769_a.mp4", "ss": 1}, {"clip": "9790209_a.mp4", "ss": 1}]},
+  {"ch": "s", "visual": "ford",
+   "text": "Ford's new cheap electric pickup starts at 28,350.",
+   "clips": [{"clip": "13294964_a.mp4", "ss": 1}, {"clip": "6326861_a.mp4", "ss": 4}]},
+  {"ch": "s", "visual": "ending",
+   "text": "Would you give up the screen to save thousands? Tell me below. Follow EV Drive.",
+   "clips": [{"clip": "18321828_a.mp4", "ss": 1}, {"clip": "18321828_b.mp4", "ss": 1}]}
+ ]
+}
