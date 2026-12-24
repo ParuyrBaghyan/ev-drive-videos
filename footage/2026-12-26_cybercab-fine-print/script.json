@@ -1,0 +1,133 @@
+{
+ "title": "You Own This Tesla. But Tesla Can Switch It Off #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "You would pay about 32,000 dollars for this Tesla, and still need Tesla's permission to sell it.",
+   "clips": [
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "delivery",
+   "text": "On December 23, the first privately owned Cybercab drove itself to its owner in Austin. It has no steering wheel and no pedals.",
+   "clips": [
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "sub",
+   "text": "But the fine print says: without a 299 dollar monthly subscription, it will not operate.",
+   "clips": [
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 4
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "rules",
+   "text": "You must ride along on most trips. It can't work for Uber. No window tint, and no wraps. And Tesla can shrink its driving area anytime.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "19797397_a.mp4",
+     "ss": 0.3
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 2
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "reveal",
+   "text": "Here's the surprise. Tesla can disable the car remotely. Sell it without permission, and you could owe at least 50,000 dollars.",
+   "clips": [
+    {
+     "clip": "14504687_b.mp4",
+     "ss": 5
+    },
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fair",
+   "text": "To be fair, the fee covers tires and maintenance, and Elon Musk says it's too high.",
+   "clips": [
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, is this your car, or Tesla's car? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
