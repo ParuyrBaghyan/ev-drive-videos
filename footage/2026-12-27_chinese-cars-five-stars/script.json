@@ -1,0 +1,124 @@
+{
+ "title": "Europe Crash-Tested 19 Chinese Cars. Here's How They Did #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {
+  "Euro NCAP": "Euro En-Cap"
+ },
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your next car might be Chinese, and all 19 that Europe's safety testers rated this year got five stars.",
+   "clips": [
+    {
+     "clip": "13294964_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790186_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "share",
+   "text": "That's out of 40 cars Euro NCAP rated in 2026, under its new rules. Nearly half of everything tested was Chinese.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "14742963_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "rivals",
+   "text": "Meanwhile, Renault's new Twingo got two stars. Two Volkswagen Group cars got four, unless you pay extra for driver assistance.",
+   "clips": [
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "catch",
+   "text": "But five stars isn't perfect. One Chinese SUV scored 94 percent in crash protection, yet recognized speed limits only 43 percent of the time.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.3
+    },
+    {
+     "clip": "14700769_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "weak",
+   "text": "Speed limit recognition was where Chinese cars lost the most points.",
+   "clips": [
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "None of these 19 are sold in America. Would you buy one if they were? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
