@@ -1,0 +1,129 @@
+{
+ "title": "Electric Cars Have More Faults. But Not the Big Ones #shorts",
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "say": {},
+ "chapters": {
+  "s": "s"
+ },
+ "scenes": [
+  {
+   "ch": "s",
+   "visual": "hook",
+   "text": "Your 5 year old electric car is less likely to have a major fault than a gas car. 15 percent, versus 18.",
+   "clips": [
+    {
+     "clip": "16976169_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "13979384_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "survey",
+   "text": "That's from a new British survey by Which, of cars five to nine years old.",
+   "clips": [
+    {
+     "clip": "8328143_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "12421980_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "minor",
+   "text": "But electric cars have more small problems. 41 percent had a fault, versus 38 for gas.",
+   "clips": [
+    {
+     "clip": "12882751_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14504687_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "8470297_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "battery",
+   "text": "And the battery? Only 2.6 percent had a battery fault.",
+   "clips": [
+    {
+     "clip": "9790187_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "9790209_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "phev",
+   "text": "The real surprise? Plug-in hybrids did worst, 25 percent major faults. Regular hybrids did best, at 9.",
+   "clips": [
+    {
+     "clip": "8470297_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "14742963_a.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "6326861_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "fair",
+   "text": "To be fair, owners reported these faults themselves.",
+   "clips": [
+    {
+     "clip": "16655564_a.mp4",
+     "ss": 0.5
+    },
+    {
+     "clip": "12186283_a.mp4",
+     "ss": 1
+    }
+   ]
+  },
+  {
+   "ch": "s",
+   "visual": "ending",
+   "text": "So, would you buy a used electric car? Follow EV Drive.",
+   "clips": [
+    {
+     "clip": "14700769_b.mp4",
+     "ss": 1
+    },
+    {
+     "clip": "18321828_b.mp4",
+     "ss": 1
+    }
+   ]
+  }
+ ]
+}
